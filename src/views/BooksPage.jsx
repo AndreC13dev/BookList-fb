@@ -8,7 +8,7 @@ import { Link } from 'react-router-dom';
 function BooksPage() {
   const dispatch = useDispatch();
   const books = useSelector(selectBooks).books;
-  const pageTitle = "Library made by Castro";
+  const pageTitle = "Library made by Castro v1";
 
   const bookStatus = useSelector(selectBooks).status;
   useEffect(()=>{
